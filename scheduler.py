@@ -10,7 +10,8 @@ from pyfcm.errors import FCMNotRegisteredError
 from pytz import utc
 
 import medicover
-from app_context import user_contexts, fcm, db_url, scheduler_contexts
+import pushover
+from app_context import user_contexts, fcm, db_url, scheduler_contexts, pushover_user_key, pushover_api_token
 from medicover.appointments import SearchParams, Appointment
 from user_context import UserContext
 
@@ -56,6 +57,9 @@ def _notify(user_context: UserContext, body: str, click_action: str) -> None:
     if tokens_to_remove:
         user_context.data.fcm_token -= tokens_to_remove
         user_contexts.set(user_context)
+
+    if pushover_user_key and pushover_api_token:
+        pushover.notify(pushover_user_key, pushover_api_token, "Medibot Search", body)
 
 
 def _search(username: str, search_params: SearchParams, search_url: str, autobook: bool, job_id: str):
