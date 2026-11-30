@@ -139,15 +139,11 @@ form .form-select input {
     background: rgba(245, 246, 250, 0.75);
     backdrop-filter: blur(2px);
     visibility: hidden;
-    opacity: 0;
-    transition: opacity 0.2s ease, visibility 0s linear 0.2s;
 }
 
+/* no transition: browsers may stop running transitions once navigation starts */
 #loading-overlay.show {
     visibility: visible;
-    opacity: 1;
-    /* small delay avoids a flash on fast navigations */
-    transition: opacity 0.2s ease 0.15s, visibility 0s linear 0s;
 }
 
 #loading-overlay .loading-box {
