@@ -133,7 +133,7 @@ class PersonAppointment(BaseModel):
     visitType: str
     date: str
     state: str
-    payment: Optional[str] = None
+    payment: Optional[dict] = None
 
 
 class PersonAppointmentsResponse(BaseModel):

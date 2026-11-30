@@ -96,9 +96,14 @@ def _search(username: str, search_params: SearchParams, search_url: str, autoboo
             scheduler_contexts.put(job_id, [x.bookingString for x in results])
 
             if len(new_results) > 0:
+                details = "\n".join(
+                    f"{r.doctor.name if r.doctor else 'N/A'}, {r.clinic.name} @ "
+                    f"{r.appointmentDate.strftime('%Y-%m-%d %H:%M')}"
+                    for r in new_results
+                )
                 _notify(
                     user_context=user_context,
-                    body=f"Found {len(new_results)} appointments!",
+                    body=f"Found {len(new_results)} appointment(s)!\n{details}",
                     click_action=search_url
                 )
                 logging.info(f"Found {len(new_results)} appointments for {job_id}, notification sent to {username}")
