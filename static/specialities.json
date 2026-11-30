@@ -356,6 +356,10 @@
     "name": "Stomatolog dziecięcy - leczenie"
   },
   {
+    "id": "1196",
+    "name": "Pedodonta"
+  },
+  {
     "id": "29178",
     "name": "Diabetolog - porada telefoniczna"
   },
@@ -702,5 +706,293 @@
   {
     "id": "114330",
     "name": "Kardiolog - porada umawiana czat TeleCentrum"
+  },
+  {
+    "id": "28",
+    "name": "Stomatolog"
+  },
+  {
+    "id": "55",
+    "name": "Kardiolog dziecięcy"
+  },
+  {
+    "id": "114",
+    "name": "Ortodonta"
+  },
+  {
+    "id": "115",
+    "name": "Chirurg szczękowy"
+  },
+  {
+    "id": "130",
+    "name": "Chirurg stomatolog"
+  },
+  {
+    "id": "133",
+    "name": "Periodontolog"
+  },
+  {
+    "id": "173",
+    "name": "Psycholog dziecięcy"
+  },
+  {
+    "id": "212",
+    "name": "Pulmonolog dziecięcy"
+  },
+  {
+    "id": "986",
+    "name": "Implantolog"
+  },
+  {
+    "id": "1192",
+    "name": "Protetyk"
+  },
+  {
+    "id": "1588",
+    "name": "Medycyna Rodzinna - dzieci zdrowe"
+  },
+  {
+    "id": "1590",
+    "name": "Medycyna Rodzinna - dzieci chore"
+  },
+  {
+    "id": "1686",
+    "name": "Choroby zakaźne dzieci"
+  },
+  {
+    "id": "4148",
+    "name": "Pediatra - szczepienie grypa (dzieci zdrowe)"
+  },
+  {
+    "id": "4150",
+    "name": "Medycyna Rodzinna - szczepienie grypa (dzieci zdrowe)"
+  },
+  {
+    "id": "4924",
+    "name": "Endodonta"
+  },
+  {
+    "id": "7340",
+    "name": "Pediatra dyżurny - dzieci chore"
+  },
+  {
+    "id": "8168",
+    "name": "Angiolog"
+  },
+  {
+    "id": "9180",
+    "name": "Medycyna Rodzinna - szczepienia (dorośli)"
+  },
+  {
+    "id": "9182",
+    "name": "Medycyna Rodzinna - szczepienia (dzieci)"
+  },
+  {
+    "id": "11882",
+    "name": "Położna - czat"
+  },
+  {
+    "id": "12500",
+    "name": "Alergolog - czat"
+  },
+  {
+    "id": "12504",
+    "name": "Medycyna podróży - czat"
+  },
+  {
+    "id": "19044",
+    "name": "Medycyna Rodzinna - porada telefoniczna"
+  },
+  {
+    "id": "20056",
+    "name": "Poradnia Leczenia Boreliozy"
+  },
+  {
+    "id": "27970",
+    "name": "Medycyna Rodzinna - dzieci - porada telefoniczna"
+  },
+  {
+    "id": "27978",
+    "name": "Pediatra - infekcje"
+  },
+  {
+    "id": "28762",
+    "name": "Chirurg szczękowo-twarzowy - leczenie"
+  },
+  {
+    "id": "42046",
+    "name": "Pielęgniarka pediatryczna - porada telefoniczna"
+  },
+  {
+    "id": "44056",
+    "name": "Kardiolog dziecięcy - porada telefoniczna"
+  },
+  {
+    "id": "44072",
+    "name": "Nefrolog dziecięcy - porada telefoniczna"
+  },
+  {
+    "id": "44084",
+    "name": "Pulmonolog dziecięcy - porada telefoniczna"
+  },
+  {
+    "id": "44254",
+    "name": "Chirurg dziecięcy - porada telefoniczna"
+  },
+  {
+    "id": "44260",
+    "name": "Choroby zakaźne dzieci - porada telefoniczna"
+  },
+  {
+    "id": "44262",
+    "name": "Diabetolog dziecięcy - porada telefoniczna"
+  },
+  {
+    "id": "44268",
+    "name": "Ginekolog dziecięcy - porada telefoniczna"
+  },
+  {
+    "id": "44274",
+    "name": "Hematolog dziecięcy - porada telefoniczna"
+  },
+  {
+    "id": "48914",
+    "name": "Psycholog dorośli - porada telefoniczna"
+  },
+  {
+    "id": "48918",
+    "name": "Psycholog dziecięcy - porada telefoniczna"
+  },
+  {
+    "id": "49300",
+    "name": "Alergolog dziecięcy - porada telefoniczna zdalna"
+  },
+  {
+    "id": "49382",
+    "name": "Pediatra - porada telefoniczna zdalna"
+  },
+  {
+    "id": "49390",
+    "name": "Położna - porada telefoniczna zdalna"
+  },
+  {
+    "id": "50498",
+    "name": "Optometrysta - porada telefoniczna"
+  },
+  {
+    "id": "52108",
+    "name": "Punkt Pobrań - dzieci"
+  },
+  {
+    "id": "52306",
+    "name": "Okulistyka - badanie wzroku dzieci po badaniu dna oka"
+  },
+  {
+    "id": "52708",
+    "name": "Immunolog dziecięcy"
+  },
+  {
+    "id": "54914",
+    "name": "Immunolog dziecięcy - porada telefoniczna"
+  },
+  {
+    "id": "55320",
+    "name": "Okulistyka - dobór soczewek kontaktowych - dzieci"
+  },
+  {
+    "id": "62342",
+    "name": "Fizjoterapia stomatologiczna"
+  },
+  {
+    "id": "63352",
+    "name": "Pediatra - poddostawca"
+  },
+  {
+    "id": "63748",
+    "name": "Invisalign"
+  },
+  {
+    "id": "64348",
+    "name": "Gastroenterolog dziecięcy FFS"
+  },
+  {
+    "id": "68962",
+    "name": "Logopedia stomatologiczna - kontynuacja leczenia"
+  },
+  {
+    "id": "100470",
+    "name": "Medycyna Sportowa - dzieci"
+  },
+  {
+    "id": "105288",
+    "name": "Urolog dorośli - próba Mearesa-Stameya"
+  },
+  {
+    "id": "111910",
+    "name": "Pediatra - porada umawiana czat TeleCentrum"
+  },
+  {
+    "id": "114726",
+    "name": "Pediatra - porada umawiana wideo TeleCentrum"
+  },
+  {
+    "id": "114926",
+    "name": "Internista - porada umawiana wideo TeleCentrum"
+  },
+  {
+    "id": "115124",
+    "name": "Okulistyka-dobór okularów i soczewek-dzieci(po badaniu dna oka)"
+  },
+  {
+    "id": "115524",
+    "name": "Pielęgniarka - skierowania na badania zalecone"
+  },
+  {
+    "id": "115526",
+    "name": "Pielęgniarka-skierowania na badania zalecone-porada telefoniczna"
+  },
+  {
+    "id": "115934",
+    "name": "Alergolog - porada umawiana wideo TeleCentrum"
+  },
+  {
+    "id": "115938",
+    "name": "Alergolog - porada umawiana czat TeleCentrum"
+  },
+  {
+    "id": "116330",
+    "name": "Dermatolog - porada umawiana czat TeleCentrum"
+  },
+  {
+    "id": "116530",
+    "name": "Endokrynolog - porada umawiana czat TeleCentrum"
+  },
+  {
+    "id": "116538",
+    "name": "Ginekolog - porada umawiana czat TeleCentrum"
+  },
+  {
+    "id": "116730",
+    "name": "Ginekologia - porada poporodowa u położnej - porada telefoniczna"
+  },
+  {
+    "id": "116732",
+    "name": "Ginekologia - porada poporodowa u położnej"
+  },
+  {
+    "id": "117730",
+    "name": "Sonochirurgia - kwalifikacja"
+  },
+  {
+    "id": "118992",
+    "name": "Ginekolog - potwierdzenie ciąży"
+  },
+  {
+    "id": "121148",
+    "name": "Medicover Express - szcz. grypa dzieci - specjalista med."
+  },
+  {
+    "id": "121782",
+    "name": "Diabetolog dorośli - porada telefoniczna - Priorytet"
   }
 ]
