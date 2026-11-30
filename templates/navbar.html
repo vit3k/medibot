@@ -8,15 +8,15 @@
             </span>
         </a>
         <div class="dropdown ms-auto">
-            <span class="navbar-text dropdown-toggle" style="cursor:pointer;" id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+            <button type="button" class="btn btn-link navbar-text text-decoration-none dropdown-toggle py-2" id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false">
                 Witaj {{ user.firstName }}
                 <span id="fcm-bell" class="d-none"></span>
-            </span>
+            </button>
             <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userDropdown">
                 {% if isAdmin %}
-                <li><a class="dropdown-item" href="/admin">Panel administracyjny</a></li>
+                <li><a class="dropdown-item py-2" href="/admin">Panel administracyjny</a></li>
                 {% endif %}
-                <li><a class="dropdown-item" href="/logout">Wyloguj</a></li>
+                <li><a class="dropdown-item py-2" href="/logout">Wyloguj</a></li>
             </ul>
         </div>
     </div>
