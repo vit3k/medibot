@@ -94,46 +94,49 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // Attach js-loading-overlay to form submit (only if valid)
-    function showLoadingOverlay() {
-        if (!window.jsLoadingOverlayActive) {
-            window.jsLoadingOverlayActive = true;
-            window.JsLoadingOverlay.show({
-                'backgroundColor': '#000',
-                'opacity': 0.5,
-                'spinnerIcon': 'ball-spin-clockwise',
-                'spinnerColor': '#fff',
-                'spinnerSize': '2x',
-                'overlayIDName': 'js-loading-overlay',
-                'offsetTop': 0,
-                'offsetLeft': 0,
-                'overlayZIndex': 9998
-            });
-        }
+    // Full-screen loading overlay shown while the next page is being loaded
+    const loadingOverlay = document.createElement('div');
+    loadingOverlay.id = 'loading-overlay';
+    loadingOverlay.setAttribute('role', 'status');
+    loadingOverlay.setAttribute('aria-live', 'polite');
+    loadingOverlay.innerHTML =
+        '<div class="loading-box">' +
+        '<div class="spinner-border text-primary" aria-hidden="true"></div>' +
+        '<div class="loading-text">Ładowanie…</div>' +
+        '</div>';
+    document.body.appendChild(loadingOverlay);
+
+    function showLoadingOverlay(text) {
+        loadingOverlay.querySelector('.loading-text').textContent = text || 'Ładowanie…';
+        loadingOverlay.classList.add('show');
     }
 
     function hideLoadingOverlay() {
-        window.JsLoadingOverlay.hide();
-        window.jsLoadingOverlayActive = false;
+        loadingOverlay.classList.remove('show');
     }
 
-    // Attach to all forms: show overlay only if form is valid
-    document.querySelectorAll('form').forEach(function (form) {
-        form.addEventListener('submit', function (e) {
-            if (form.checkValidity()) {
-                showLoadingOverlay();
-            }
-        });
-    });
-    // Attach to all anchor buttons (e.g., .btn-success, .btn-outline-primary, etc.)
-    document.querySelectorAll('a.btn').forEach(function (a) {
-        a.addEventListener('click', function (e) {
-            showLoadingOverlay();
-        });
+    // Show overlay on submit of any valid form
+    document.addEventListener('submit', function (e) {
+        const form = e.target;
+        if (e.defaultPrevented || !form.checkValidity()) return;
+        const submitter = e.submitter;
+        const text = (submitter && submitter.dataset.loadingText) || form.dataset.loadingText;
+        showLoadingOverlay(text);
     });
 
-    // Also, hide overlay on pageshow event (for bfcache/back-forward cache)
-    window.addEventListener('pageshow', function (event) {
+    // Show overlay on clicks of same-origin links that navigate to another page
+    document.addEventListener('click', function (e) {
+        if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        const a = e.target.closest('a[href]');
+        if (!a || a.target === '_blank' || a.hasAttribute('download') || a.dataset.bsToggle) return;
+        const url = new URL(a.href, window.location.href);
+        if (url.origin !== window.location.origin) return;
+        if (url.pathname === window.location.pathname && url.search === window.location.search && url.hash) return;
+        showLoadingOverlay(a.dataset.loadingText);
+    });
+
+    // Hide overlay when the page is restored from back-forward cache
+    window.addEventListener('pageshow', function () {
         hideLoadingOverlay();
     });
 

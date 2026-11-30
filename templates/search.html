@@ -133,10 +133,10 @@
                         <div class="row mb-3">
                             <div class="col-md-3"></div>
                             <div class="col-md-9 d-flex gap-2">
-                                <button type="submit" class="btn btn-primary flex-fill" formaction="/search" formmethod="get">
+                                <button type="submit" class="btn btn-primary flex-fill" formaction="/search" formmethod="get" data-loading-text="Szukam wizyt…">
                                     <i class="bi bi-search"></i> Szukaj wizyt
                                 </button>
-                                <button type="submit" class="btn btn-success flex-fill" formaction="/add_job" formmethod="get">
+                                <button type="submit" class="btn btn-success flex-fill" formaction="/add_job" formmethod="get" data-loading-text="Zapisuję monitor…">
                                     <i class="bi bi-clock"></i> Zaplanuj monitor
                                 </button>
                             </div>
@@ -172,7 +172,7 @@
                                 <td>{{ a.doctor.name }}</td>
                                 <td>{{ a.specialty.name }}</td>
                                 <td>
-                                    <form method="post" action="/book" class="d-inline">
+                                    <form method="post" action="/book" class="d-inline" data-loading-text="Rezerwuję wizytę…">
                                         <input type="hidden" name="booking_string" value="{{ a.bookingString }}">
                                         {% if previous_id %}
                                             <input type="hidden" name="previous_booking_id" value="{{ previous_id }}">

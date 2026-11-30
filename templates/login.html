@@ -16,7 +16,7 @@
     <h2 class="mb-4 text-primary text-center">Witaj w MediBOT
         <span style="font-size: 0.6em">{{ app_version }}</span>
     </h2>
-    <form method="post" action="/login">
+    <form method="post" action="/login" data-loading-text="Logowanie do Medicover…">
         <div class="mb-3">
             <label for="username" class="form-label">Numer karty Medicover</label>
             <input type="text" class="form-control" id="username" name="username" required autofocus>

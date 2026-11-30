@@ -15,7 +15,6 @@
     "bootstrap5-tags": "^1.7.16",
     "firebase": "^12.13.0",
     "jquery": "^3.7.1",
-    "js-loading-overlay": "^1.2.0",
     "nouislider": "^15.8.1"
   }
 }

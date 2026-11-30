@@ -14,7 +14,7 @@
     <!-- Optionally add a logo here -->
     <img src="/static/medi_ico.png" class="login-logo" alt="Logo">
     <h2 class="mb-4 text-primary text-center">Weryfikacja dwuetapowa</h2>
-    <form method="post" action="/mfa">
+    <form method="post" action="/mfa" data-loading-text="Weryfikuję kod…">
         <div class="mb-3">
             <label for="mfa" class="form-label">Podaj kod MFA</label>
             <input type="text" class="form-control" id="mfa" name="mfa" required autofocus>

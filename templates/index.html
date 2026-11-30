@@ -29,7 +29,7 @@
 
                 <!-- Desktop form -->
                 <div class="d-none d-md-block">
-                    <form method="get" action="/search" id="monitor-form"
+                    <form method="get" action="/search" id="monitor-form" data-loading-text="Szukam wizyt…"
                           style="max-width: 50rem; margin: 0 auto;">
                         <input type="hidden" name="region_ids" value="{{ user.homeClinicId }}">
                         <div class="d-flex align-items-stretch shadow-lg"
@@ -59,7 +59,7 @@
 
                 <!-- Mobile form -->
                 <div class="d-block d-md-none">
-                    <form method="get" action="/search" id="mobile-monitor-form"
+                    <form method="get" action="/search" id="mobile-monitor-form" data-loading-text="Szukam wizyt…"
                           style="max-width: 95%; margin: 0 auto;">
                         <input type="hidden" name="region_ids" value="{{ user.homeClinicId }}">
                         <select class="selectpicker w-100 mb-2"
@@ -113,7 +113,7 @@
                                 <td>{{ a.doctor.name }}</td>
                                 <td>
                                     <a href="/search?region_ids={{ a.region.id }}&specialty_ids={{ a.specialty.id }}&clinic_ids={{ a.clinic.id }}&doctor_ids={{ a.doctor.id }}&previous_id={{ a.id }}"
-                                       class="btn btn-outline-primary btn-sm" aria-label="Zamień">
+                                       class="btn btn-outline-primary btn-sm" aria-label="Zamień" data-loading-text="Szukam wizyt…">
                                         <i class="bi bi-arrow-repeat"></i>
                                     </a>
                                 </td>

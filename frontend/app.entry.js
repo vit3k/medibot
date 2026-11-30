@@ -10,7 +10,6 @@ require('bootstrap-datepicker');
 import Tags from 'bootstrap5-tags';
 window.Tags = Tags;
 
-require('js-loading-overlay');
 const noUiSlider = require('nouislider');
 window.noUiSlider = noUiSlider;
 
